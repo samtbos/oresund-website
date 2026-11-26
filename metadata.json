@@ -1,0 +1,8 @@
+{
+  "name": "Oresund Logistics",
+  "description": "Bulawayo 21-tonne tipper truck hire and bulk building sand supply (River Sand, Pit Sand, Quarry, and Filler) with live booking estimator and WhatsApp dispatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
