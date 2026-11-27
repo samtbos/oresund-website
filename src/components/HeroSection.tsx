@@ -43,7 +43,7 @@ export function HeroSection() {
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-14 lg:pt-24 lg:pb-16">
-        <div className="max-w-2xl">
+        <div className="max-w-3xl">
           {/* Unboxed regional metadata line with typographic separators */}
           <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm text-amber-400 font-medium tracking-wide mb-5">
             <span>Bulawayo &amp; Matabeleland</span>
@@ -60,7 +60,7 @@ export function HeroSection() {
           </div>
 
           <h1
-            className="font-display font-extrabold tracking-tight text-white leading-[1.08] mb-6"
+            className="font-display font-extrabold tracking-tight text-white leading-[1.08] mb-6 max-w-2xl"
             style={{
               fontSize: 'clamp(2.25rem, 4.2vw, 3.75rem)',
               textWrap: 'balance',
@@ -75,7 +75,7 @@ export function HeroSection() {
             works across Bulawayo, alongside dedicated tipper truck hire.
           </p>
 
-          <div className="flex flex-col sm:flex-row sm:items-center gap-3.5">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-3.5 max-w-3xl">
             <a
               href="#booking"
               className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm sm:text-base transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400"
@@ -92,6 +92,24 @@ export function HeroSection() {
             >
               <MessageCircle className="w-4 h-4 text-emerald-400" aria-hidden="true" />
               WhatsApp {DISPLAY_PHONE}
+            </a>
+
+            <a
+              href="https://www.facebook.com/share/1CPSgV3Dge/?mibextid=wwXIfr"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit Oresund Logistics on Facebook"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-slate-900/80 hover:bg-slate-800 border border-slate-600/80 text-white font-semibold text-sm sm:text-base transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+                className="w-4 h-4 text-blue-400 shrink-0"
+              >
+                <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.267h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z" />
+              </svg>
+              Facebook
             </a>
           </div>
         </div>
