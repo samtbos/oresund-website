@@ -111,7 +111,7 @@ export function Footer({ onSelectMaterial, onHireTruck }: FooterProps) {
                 <div>
                   <dt className="text-xs text-slate-500">Operating Hours</dt>
                   <dd className="font-mono text-slate-300 mt-0.5 tabular-nums">
-                    Mon – Sat · 07:00 – 17:30
+                    Mon-Sun 0700hrs to 2200hrs
                   </dd>
                 </div>
               </dl>
